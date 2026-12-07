@@ -384,7 +384,13 @@ If an owner forgets their PIN, selecting **Forgot PIN?** on the sign-in screen d
 
 <p align="center">
   <a href="https://github.com/mahmoudteirdev">
-    <img src="https://github-readme-stats.vercel.app/api?username=mahmoudteirdev&show_icons=true&theme=transparent&title_color=0A5C56&icon_color=F26B21&text_color=55625D&border_color=D9DDD5" alt="Mahmoud Teir's GitHub stats" />
+    <img src="https://streak-stats.demolab.com?user=mahmoudteirdev&theme=transparent&ring=0A5C56&fire=F26B21&currStreakLabel=0A5C56&sideLabels=55625D&dates=55625D&border=D9DDD5&currStreakNum=0A5C56&sideNums=0A5C56" alt="Mahmoud Teir's GitHub Streak & Contributions" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mahmoudteirdev">
+    <img src="https://ghchart.rshah.org/0A5C56/mahmoudteirdev" alt="Mahmoud Teir's GitHub Contribution Chart" width="95%" />
   </a>
 </p>
 

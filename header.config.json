@@ -1,0 +1,40 @@
+{
+  "name": "Nuqta",
+  "nativeName": "نُقطة",
+  "tagline": "The offline ledger & router manager for MikroTik hotspot networks",
+  "theme": "teal",
+  "chips": [
+    "Generate",
+    "Print",
+    "Deliver",
+    "Settle"
+  ],
+  "floating": [
+    "7KQM-2XPA",
+    "H9TD-4WRE",
+    "B3NF-8GVK"
+  ],
+  "ticker": [
+    "B-1008 SENT 100 CARDS",
+    "ROUTER CONFIRMED 88",
+    "PRINTED ONLY WHAT IS CONFIRMED",
+    "DELIVERED TO DISTRIBUTOR",
+    "7KQM-2XPA FIRST USE",
+    "DEBT ADDED ONCE",
+    "SETTLED AND LOGGED",
+    "NO INTERNET NEEDED"
+  ],
+  "letter": "",
+  "colors": {},
+  "mark": {
+    "strokes": [
+      "M5.5 21v4a18.5 18.5 0 0 0 37 0v-4"
+    ],
+    "strokeWidth": 7.5,
+    "dot": {
+      "cx": 24,
+      "cy": 10,
+      "r": 6.5
+    }
+  }
+}
